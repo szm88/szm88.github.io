@@ -28,16 +28,55 @@ I am interested in the connections between:
 - **Action:** connecting understanding with interaction in the physical world.
 - **Learning:** developing capabilities through experience and feedback.
 
-## Selected work
-{: #projects}
+## Publications & projects
+{: #publications}
 
-### ABot-Claw
+<span id="projects"></span>
 
-**A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents**
+Listed by first release or publication date, newest first. Revision dates are noted separately.
 
-An embodied AI framework from AMAP CV Lab, built on OpenClaw for collaborative robotic agents. It combines navigation and action models with a Vision-Language-Action-Critic (VLAC) feedback loop, and shares visual, semantic, and geometric memory across robots to support task monitoring, adaptation, and coordination.
+### 2026
 
-[View ABot-Claw on GitHub](https://github.com/amap-cvlab/ABot-Claw)
+#### ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents
+{: #abot-claw}
+
+Dongjie Huo, Haoyun Liu, Guoqing Liu, Dekang Qi, **Zhiming Sun**, Maoguo Gao, Jianxin He, Yandan Yang, Xinyuan Chang, Feng Xiong, Xing Wei, Zhiheng Ma, Mu Xu.
+
+*arXiv preprint · First posted: 11 April 2026 · Revised: 17 April 2026*
+
+An OpenClaw-based embodied agent system for long-horizon tasks and multi-robot collaboration, combining shared multimodal memory with VLAC feedback for task monitoring and correction.
+
+**Author position:** 5th. **My contribution:** humanoid robot deployment, as recorded in the paper's contribution statement.
+
+[Paper](https://arxiv.org/abs/2604.10096) · [Code](https://github.com/amap-cvlab/ABot-Claw) · [Contributions](https://arxiv.org/html/2604.10096v2#S6)
+
+#### DRIVE-Nav: Directional Reasoning, Inspection, and Verification for Efficient Open-Vocabulary Navigation
+{: #drive-nav}
+
+Maoguo Gao, Zejun Zhu, **Zhiming Sun**, Zhengwei Ma, Longze Yuan, Zhongjing Ma, Zhigang Gao, Jinhui Zhang, Suli Zou.
+
+*arXiv preprint · First posted: 30 March 2026 · Revised: 27 June 2026*
+
+Open-vocabulary object navigation using directional reasoning, visual inspection, and cross-frame verification to find language-specified objects efficiently, with deployment on a physical humanoid robot.
+
+**Author position:** 3rd. **Affiliation in this paper:** DeepBlue College.
+
+[Paper](https://arxiv.org/abs/2603.28691) · [Full text](https://arxiv.org/html/2603.28691v2)
+
+### 2017
+
+#### A 2D Voronoi-Based Random Tree for Path Planning in Complicated 3D Environments
+{: #voronoi-random-tree}
+
+Zheng Fang, Chengzhi Luan, **Zhiming Sun**.
+
+*IAS-14 (conference held in 2016) · Springer proceedings published: 11 February 2017 · pp. 433–445*
+
+Path planning in complex 3D environments using a 2D Voronoi diagram to guide random-tree growth through narrow passages and rooms.
+
+**Author position:** 3rd.
+
+[Paper / DOI](https://doi.org/10.1007/978-3-319-48036-7_31)
 
 ## Contact
 {: #contact}

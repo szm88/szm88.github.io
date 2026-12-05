@@ -26,16 +26,55 @@ description: "Zhiming Sun，高德（阿里巴巴集团）研究员，研究方�
 - **行动：**将理解与物理世界中的交互连接起来。
 - **学习：**通过经验与反馈发展能力。
 
-## 研究项目
-{: #projects}
+## 论文与项目
+{: #publications}
 
-### ABot-Claw
+<span id="projects"></span>
 
-**面向持续运行、协同与自演进机器人智能体的基础框架**
+按首次公开或正式出版时间从新到旧排列，修订日期单独注明。
 
-AMAP CV Lab 基于 OpenClaw 构建的具身智能框架，面向多机器人协作。通过 Vision-Language-Action-Critic（VLAC）反馈闭环连接导航与动作模型，并在机器人之间共享视觉、语义与几何记忆，支持任务进度监测、自适应调整和协同执行。
+### 2026
 
-[在 GitHub 查看 ABot-Claw](https://github.com/amap-cvlab/ABot-Claw)
+#### ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents
+{: #abot-claw}
+
+Dongjie Huo, Haoyun Liu, Guoqing Liu, Dekang Qi, **Zhiming Sun**, Maoguo Gao, Jianxin He, Yandan Yang, Xinyuan Chang, Feng Xiong, Xing Wei, Zhiheng Ma, Mu Xu。
+
+*arXiv 预印本 · 首次上传：2026 年 4 月 11 日 · 修订：2026 年 4 月 17 日*
+
+基于 OpenClaw 的具身智能体系统，面向长期任务与多机器人协作，通过共享多模态记忆和 VLAC 反馈闭环实现任务监测与纠错。
+
+**作者位次：**第 5 作者。**本人贡献：**人形机器人部署，见论文贡献说明。
+
+[论文](https://arxiv.org/abs/2604.10096) · [代码](https://github.com/amap-cvlab/ABot-Claw) · [贡献说明](https://arxiv.org/html/2604.10096v2#S6)
+
+#### DRIVE-Nav: Directional Reasoning, Inspection, and Verification for Efficient Open-Vocabulary Navigation
+{: #drive-nav}
+
+Maoguo Gao, Zejun Zhu, **Zhiming Sun**, Zhengwei Ma, Longze Yuan, Zhongjing Ma, Zhigang Gao, Jinhui Zhang, Suli Zou。
+
+*arXiv 预印本 · 首次上传：2026 年 3 月 30 日 · 修订：2026 年 6 月 27 日*
+
+研究开放词汇目标导航，通过方向推理、视觉观察与跨帧验证，提高机器人寻找语言指定物体的效率，并完成人形机器人实机验证。
+
+**作者位次：**第 3 作者。**论文署名单位：**DeepBlue College。
+
+[论文](https://arxiv.org/abs/2603.28691) · [全文](https://arxiv.org/html/2603.28691v2)
+
+### 2017
+
+#### A 2D Voronoi-Based Random Tree for Path Planning in Complicated 3D Environments
+{: #voronoi-random-tree}
+
+Zheng Fang, Chengzhi Luan, **Zhiming Sun**。
+
+*IAS-14（会议于 2016 年召开）· Springer 论文集出版：2017 年 2 月 11 日 · 第 433–445 页*
+
+研究复杂三维环境中的路径规划，利用二维 Voronoi 图引导随机树生长，寻找穿过狭窄通道与房间的可行路径。
+
+**作者位次：**第 3 作者。
+
+[论文 / DOI](https://doi.org/10.1007/978-3-319-48036-7_31)
 
 ## 联系方式
 {: #contact}
