@@ -36,6 +36,24 @@ Listed by first release or publication date, newest first. Revision dates are no
 
 ### 2026
 
+#### ABot-M0.5: Unified Mobility-and-Manipulation World Action Model
+{: #abot-m05}
+
+*Project contribution · Acknowledged contributor · First posted: 1 July 2026 · Revised: 6 July 2026*
+
+<figure class="publication-figure">
+  <a href="{{ '/images/publications/abot-m05-overview.png' | relative_url }}" target="_blank" rel="noopener" aria-label="View the ABot-M0.5 overview at full size">
+    <img src="{{ '/images/publications/abot-m05-overview.png' | relative_url }}" alt="ABot-M0.5 overview showing three-stage training, video-to-action modeling, and real-world mobile manipulation tasks." width="1304" height="962" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Model and task overview · AMAP CV Lab, <a href="https://arxiv.org/html/2607.00678v2#S1.F1">Figure 1 from the paper</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>). Click the image to view full size.</figcaption>
+</figure>
+
+A world action model for mobile manipulation, linking video prediction, intermediate latent actions, and robot controls to support long-horizon navigation and manipulation.
+
+**My contribution:** data collection and processing, credited in the paper's acknowledgments.
+
+[Paper](https://arxiv.org/abs/2607.00678) · [Code](https://github.com/amap-cvlab/ABot-Manipulation) · [Acknowledgments](https://arxiv.org/html/2607.00678v2#S7.SS0.SSS0.Px1)
+
 #### ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents
 {: #abot-claw}
 

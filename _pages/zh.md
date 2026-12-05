@@ -34,6 +34,24 @@ description: "Zhiming Sun，高德（阿里巴巴集团）研究员，研究方�
 
 ### 2026
 
+#### ABot-M0.5: Unified Mobility-and-Manipulation World Action Model
+{: #abot-m05}
+
+*项目贡献 · 论文致谢 · 首次公开：2026 年 7 月 1 日 · 修订：2026 年 7 月 6 日*
+
+<figure class="publication-figure">
+  <a href="{{ '/images/publications/abot-m05-overview.png' | relative_url }}" target="_blank" rel="noopener" aria-label="查看 ABot-M0.5 总览原图">
+    <img src="{{ '/images/publications/abot-m05-overview.png' | relative_url }}" alt="ABot-M0.5 总览：三阶段训练、从视频到动作的建模流程，以及实机移动操作任务。" width="1304" height="962" loading="lazy" decoding="async">
+  </a>
+  <figcaption>模型与任务总览 · AMAP CV Lab，<a href="https://arxiv.org/html/2607.00678v2#S1.F1">论文原图 1</a>（<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>）。点击图片查看大图。</figcaption>
+</figure>
+
+统一移动与操作的世界动作模型（WAM），将视频预测、中间潜在动作与机器人控制结合，面向长时序导航与操作任务。
+
+**本人贡献：**数据采集与处理，已在论文致谢中列明。
+
+[论文](https://arxiv.org/abs/2607.00678) · [代码](https://github.com/amap-cvlab/ABot-Manipulation) · [论文致谢](https://arxiv.org/html/2607.00678v2#S7.SS0.SSS0.Px1)
+
 #### ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents
 {: #abot-claw}
 
