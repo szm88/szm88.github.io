@@ -44,6 +44,13 @@ Dongjie Huo, Haoyun Liu, Guoqing Liu, Dekang Qi, **Zhiming Sun**, Maoguo Gao, Ji
 
 *arXiv preprint · First posted: 11 April 2026 · Revised: 17 April 2026*
 
+<figure class="publication-figure">
+  <a href="{{ '/images/publications/abot-claw-architecture.png' | relative_url }}" target="_blank" rel="noopener" aria-label="View the ABot-Claw architecture at full size">
+    <img src="{{ '/images/publications/abot-claw-architecture.png' | relative_url }}" alt="ABot-Claw system architecture connecting OpenClaw, robot embodiments, and perception, memory, and action services." width="1387" height="839" loading="lazy" decoding="async">
+  </a>
+  <figcaption>System architecture · <a href="https://arxiv.org/html/2604.10096v2">Figure 1 from the paper</a>. Click the image to view full size.</figcaption>
+</figure>
+
 An OpenClaw-based embodied agent system for long-horizon tasks and multi-robot collaboration, combining shared multimodal memory with VLAC feedback for task monitoring and correction.
 
 **Author position:** 5th. **My contribution:** humanoid robot deployment, as recorded in the paper's contribution statement.
@@ -56,6 +63,13 @@ An OpenClaw-based embodied agent system for long-horizon tasks and multi-robot c
 Maoguo Gao, Zejun Zhu, **Zhiming Sun**, Zhengwei Ma, Longze Yuan, Zhongjing Ma, Zhigang Gao, Jinhui Zhang, Suli Zou.
 
 *arXiv preprint · First posted: 30 March 2026 · Revised: 27 June 2026*
+
+<figure class="publication-figure">
+  <a href="{{ '/images/publications/drive-nav-pipeline.png' | relative_url }}" target="_blank" rel="noopener" aria-label="View the DRIVE-Nav pipeline at full size">
+    <img src="{{ '/images/publications/drive-nav-pipeline.png' | relative_url }}" alt="DRIVE-Nav pipeline combining directional reasoning, visual inspection, cross-frame verification, and a local navigation policy." width="1600" height="900" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Navigation pipeline · <a href="https://arxiv.org/html/2603.28691v2">Figure 2 from the paper</a>. Click the image to view full size.</figcaption>
+</figure>
 
 Open-vocabulary object navigation using directional reasoning, visual inspection, and cross-frame verification to find language-specified objects efficiently, with deployment on a physical humanoid robot.
 
@@ -71,6 +85,13 @@ Open-vocabulary object navigation using directional reasoning, visual inspection
 Zheng Fang, Chengzhi Luan, **Zhiming Sun**.
 
 *IAS-14 (conference held in 2016) · Springer proceedings published: 11 February 2017 · pp. 433–445*
+
+<figure class="publication-figure publication-figure--cover">
+  <a href="{{ '/images/publications/ias14-proceedings-cover.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="View the IAS-14 proceedings cover at full size">
+    <img src="{{ '/images/publications/ias14-proceedings-cover.jpg' | relative_url }}" alt="Cover of Intelligent Autonomous Systems 14, the Springer proceedings containing this chapter." width="640" height="970" loading="lazy" decoding="async">
+  </a>
+  <figcaption>IAS-14 proceedings cover (Springer, 2017) · <a href="https://link.springer.com/chapter/10.1007/978-3-319-48036-7_31">Publisher</a>.</figcaption>
+</figure>
 
 Path planning in complex 3D environments using a 2D Voronoi diagram to guide random-tree growth through narrow passages and rooms.
 

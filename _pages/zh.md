@@ -42,6 +42,13 @@ Dongjie Huo, Haoyun Liu, Guoqing Liu, Dekang Qi, **Zhiming Sun**, Maoguo Gao, Ji
 
 *arXiv 预印本 · 首次上传：2026 年 4 月 11 日 · 修订：2026 年 4 月 17 日*
 
+<figure class="publication-figure">
+  <a href="{{ '/images/publications/abot-claw-architecture.png' | relative_url }}" target="_blank" rel="noopener" aria-label="查看 ABot-Claw 系统架构原图">
+    <img src="{{ '/images/publications/abot-claw-architecture.png' | relative_url }}" alt="ABot-Claw 系统架构：连接 OpenClaw、不同机器人本体，以及感知、记忆和动作服务。" width="1387" height="839" loading="lazy" decoding="async">
+  </a>
+  <figcaption>系统架构 · <a href="https://arxiv.org/html/2604.10096v2">论文原图 1</a>。点击图片查看大图。</figcaption>
+</figure>
+
 基于 OpenClaw 的具身智能体系统，面向长期任务与多机器人协作，通过共享多模态记忆和 VLAC 反馈闭环实现任务监测与纠错。
 
 **作者位次：**第 5 作者。**本人贡献：**人形机器人部署，见论文贡献说明。
@@ -54,6 +61,13 @@ Dongjie Huo, Haoyun Liu, Guoqing Liu, Dekang Qi, **Zhiming Sun**, Maoguo Gao, Ji
 Maoguo Gao, Zejun Zhu, **Zhiming Sun**, Zhengwei Ma, Longze Yuan, Zhongjing Ma, Zhigang Gao, Jinhui Zhang, Suli Zou。
 
 *arXiv 预印本 · 首次上传：2026 年 3 月 30 日 · 修订：2026 年 6 月 27 日*
+
+<figure class="publication-figure">
+  <a href="{{ '/images/publications/drive-nav-pipeline.png' | relative_url }}" target="_blank" rel="noopener" aria-label="查看 DRIVE-Nav 导航流程原图">
+    <img src="{{ '/images/publications/drive-nav-pipeline.png' | relative_url }}" alt="DRIVE-Nav 导航流程：结合方向推理、视觉观察、跨帧验证与局部导航策略。" width="1600" height="900" loading="lazy" decoding="async">
+  </a>
+  <figcaption>导航流程 · <a href="https://arxiv.org/html/2603.28691v2">论文原图 2</a>。点击图片查看大图。</figcaption>
+</figure>
 
 研究开放词汇目标导航，通过方向推理、视觉观察与跨帧验证，提高机器人寻找语言指定物体的效率，并完成人形机器人实机验证。
 
@@ -69,6 +83,13 @@ Maoguo Gao, Zejun Zhu, **Zhiming Sun**, Zhengwei Ma, Longze Yuan, Zhongjing Ma, 
 Zheng Fang, Chengzhi Luan, **Zhiming Sun**。
 
 *IAS-14（会议于 2016 年召开）· Springer 论文集出版：2017 年 2 月 11 日 · 第 433–445 页*
+
+<figure class="publication-figure publication-figure--cover">
+  <a href="{{ '/images/publications/ias14-proceedings-cover.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="查看 IAS-14 论文集封面大图">
+    <img src="{{ '/images/publications/ias14-proceedings-cover.jpg' | relative_url }}" alt="收录本论文的 Springer《Intelligent Autonomous Systems 14》论文集封面。" width="640" height="970" loading="lazy" decoding="async">
+  </a>
+  <figcaption>IAS-14 论文集封面（Springer，2017）· <a href="https://link.springer.com/chapter/10.1007/978-3-319-48036-7_31">出版社页面</a>。</figcaption>
+</figure>
 
 研究复杂三维环境中的路径规划，利用二维 Voronoi 图引导随机树生长，寻找穿过狭窄通道与房间的可行路径。
 
