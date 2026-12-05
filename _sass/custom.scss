@@ -1,0 +1,13 @@
+/* Small personalizations; the layout and theme remain Academic Pages. */
+html { scroll-padding-top: 6rem; }
+.intro-role { color: var(--global-text-color-light); font-size: .95em; margin-top: -.35em; }
+.page__content a[href^="mailto:"] { overflow-wrap: anywhere; }
+.author__urls li { white-space: normal; }
+.author__avatar img { background: #edf2f5; }
+.page__content table td:first-child { white-space: nowrap; }
+.page__content table { width: 100%; }
+.page__content table th:empty { padding: 0; border: 0; }
+@media (max-width: 500px) {
+  .page__content table { font-size: .82em; }
+  .page__content table td { padding: .65em .35em; }
+}

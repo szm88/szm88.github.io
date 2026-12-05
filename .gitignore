@@ -1,0 +1,28 @@
+# Ignore the contents of the _site directory and other cache directories
+_site/
+.sass-cache/
+
+# Ignore the directory for local files during development
+local/
+
+# Ignore the Gemfile that is generated
+# Keep Gemfile.lock to make local and GitHub builds reproducible.
+
+# Ignore files created by npm
+node_modules
+# Keep package-lock.json for npm ci.
+
+# Ignore the vendor file at root level and bundle for alternative installation
+/vendor/
+.bundle/
+
+# Ignore folders related to IDEs
+.vscode/
+
+# Ignore files created by MacOS
+.DS_Store
+.jekyll-cache/
+
+# Ignore the main.min.js since it should be built as part of jekyll-build.yml
+assets/js/main.min.js
+assets/js/jquery.min.js

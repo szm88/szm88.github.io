@@ -1,0 +1,19 @@
+main:
+  - title: "About"
+    url: /
+  - title: "Research"
+    url: /#research
+  - title: "Contact"
+    url: /#contact
+  - title: "中文"
+    url: /zh/
+
+main_zh:
+  - title: "简介"
+    url: /zh/
+  - title: "研究方向"
+    url: /zh/#research
+  - title: "联系方式"
+    url: /zh/#contact
+  - title: "English"
+    url: /
