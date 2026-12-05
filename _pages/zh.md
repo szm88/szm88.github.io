@@ -26,6 +26,17 @@ description: "Zhiming Sun，高德（阿里巴巴集团）研究员，研究方�
 - **行动：**将理解与物理世界中的交互连接起来。
 - **学习：**通过经验与反馈发展能力。
 
+## 研究项目
+{: #projects}
+
+### ABot-Claw
+
+**面向持续运行、协同与自演进机器人智能体的基础框架**
+
+AMAP CV Lab 基于 OpenClaw 构建的具身智能框架，面向多机器人协作。通过 Vision-Language-Action-Critic（VLAC）反馈闭环连接导航与动作模型，并在机器人之间共享视觉、语义与几何记忆，支持任务进度监测、自适应调整和协同执行。
+
+[在 GitHub 查看 ABot-Claw](https://github.com/amap-cvlab/ABot-Claw)
+
 ## 联系方式
 {: #contact}
 

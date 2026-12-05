@@ -28,6 +28,17 @@ I am interested in the connections between:
 - **Action:** connecting understanding with interaction in the physical world.
 - **Learning:** developing capabilities through experience and feedback.
 
+## Selected work
+{: #projects}
+
+### ABot-Claw
+
+**A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents**
+
+An embodied AI framework from AMAP CV Lab, built on OpenClaw for collaborative robotic agents. It combines navigation and action models with a Vision-Language-Action-Critic (VLAC) feedback loop, and shares visual, semantic, and geometric memory across robots to support task monitoring, adaptation, and coordination.
+
+[View ABot-Claw on GitHub](https://github.com/amap-cvlab/ABot-Claw)
+
 ## Contact
 {: #contact}
 

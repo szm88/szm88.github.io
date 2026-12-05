@@ -3,6 +3,8 @@ main:
     url: /
   - title: "Research"
     url: /#research
+  - title: "Projects"
+    url: /#projects
   - title: "Contact"
     url: /#contact
   - title: "中文"
@@ -13,6 +15,8 @@ main_zh:
     url: /zh/
   - title: "研究方向"
     url: /zh/#research
+  - title: "项目"
+    url: /zh/#projects
   - title: "联系方式"
     url: /zh/#contact
   - title: "English"
