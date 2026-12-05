@@ -22,11 +22,10 @@ You can find my code and repositories on [GitHub](https://github.com/szm88), or 
 
 **Embodied Intelligence / 具身智能**
 
-I am interested in the connections between:
+My research focuses on:
 
-- **Perception:** understanding the environment through observations.
-- **Action:** connecting understanding with interaction in the physical world.
-- **Learning:** developing capabilities through experience and feedback.
+- **Motion control & WBC:** quadruped and humanoid robots.
+- **VLA & WAM:** legged humanoid robots and wheeled manipulators.
 
 ## Publications & projects
 {: #publications}
